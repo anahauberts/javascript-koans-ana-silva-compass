@@ -1,1 +1,1 @@
-teste inicial;
+Exercícios para o treinamento de automação de testes.
